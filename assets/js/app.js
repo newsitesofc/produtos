@@ -59,7 +59,7 @@
 
     const botao = document.createElement("span");
     botao.className = "buy-button";
-    botao.append("VER PRODUTO ");
+    botao.append("COMPRAR ");
     const seta = document.createElement("b");
     seta.setAttribute("aria-hidden", "true");
     seta.textContent = "→";
