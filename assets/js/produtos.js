@@ -15,7 +15,7 @@ window.produtos = [
   {
     nome: "Áudio Profissional do Zero",
     descricao: "Aqui você aprende tudo sobre áudio profissional, desde o básico até técnicas avançadas de sonorização, equipamentos e configurações..",
-    imagem: "audio_profissional_do_zero.png",
+    imagem: "assets/imagens/audio_profissional_do_zero.png",
     link: "https://pay.kiwify.com.br/9ml3xdH",
     selo: "Oferta em destaque"
   },
