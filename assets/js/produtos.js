@@ -13,10 +13,10 @@
 */
 window.produtos = [
   {
-    nome: "Nome do primeiro produto",
-    descricao: "Adicione aqui uma descrição clara do produto, destacando características, vantagens e informações importantes para o comprador.",
-    imagem: "assets/imagens/produto-01.svg",
-    link: "https://SEU-LINK-DE-VENDA-AQUI.com",
+    nome: "Áudio Profissional do Zero",
+    descricao: "Aqui você aprende tudo sobre áudio profissional, desde o básico até técnicas avançadas de sonorização, equipamentos e configurações..",
+    imagem: "áudio_profissional_do_zero.png",
+    link: "https://pay.kiwify.com.br/9ml3xdH",
     selo: "Oferta em destaque"
   },
   {
