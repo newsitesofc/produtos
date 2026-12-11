@@ -55,7 +55,7 @@
 
     const nota = document.createElement("span");
     nota.className = "product-note";
-    nota.textContent = "Acesse o link para ver detalhes";
+    nota.textContent = "Acesse o link para comprar";
 
     const botao = document.createElement("span");
     botao.className = "buy-button";
